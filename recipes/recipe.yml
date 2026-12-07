@@ -66,6 +66,7 @@ modules:
         - microsoft-edge-stable
         - gnome-extensions-app
         - vlc
+        - gnome-boxes
         
         
        
