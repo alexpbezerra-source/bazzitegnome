@@ -65,7 +65,7 @@ modules:
         - firefox-l10n-pt-BR
         - microsoft-edge-stable
         - gnome-extensions-app
-        - btop
+        - vlc
         
         
        
