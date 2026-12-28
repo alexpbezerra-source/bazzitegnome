@@ -67,6 +67,7 @@ modules:
         - gnome-extensions-app
         - vlc
         - gnome-boxes
+        - vlc
         
         
        
